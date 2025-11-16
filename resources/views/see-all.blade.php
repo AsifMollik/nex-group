@@ -58,25 +58,9 @@
             <main class="bg-white py-16 px-4 border-t border-gray-100">
                 <div class="max-w-6xl mx-auto flex flex-wrap justify-center items-center gap-x-10 gap-y-12 logo-container">
                     
-                    <!-- Logo Placeholders -->
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=NEX+REAL+ESTATE" alt="NEX REAL ESTATE" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=NEX+REAL+ESTATE'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=Mechanix" alt="Mechanix" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=Mechanix'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=fervent" alt="fervent" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=fervent'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=NexKraft" alt="NexKraft" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=NexKraft'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=ICT+OLYMPIAD" alt="ICT OLYMPIAD BANGLADESH" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=ICT+OLYMPIAD'">
-                    
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=Nexfly" alt="Nexfly" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=Nexfly'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=MindShaper" alt="MindShaper" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=MindShaper'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=Toudmela" alt="Toudmela" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=Toudmela'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=Bangla+Barta" alt="Bangla Barta" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=Bangla+Barta'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=NEXSTORY" alt="NEXSTORY" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=NEXSTORY'">
-                    <img src="https://placehold.co/200x60/f9f9f9/3D3?text=TNN" alt="TNN" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=TNN'">
-
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=nexAcademy" alt="nexAcademy" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=nexAcademy'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=BRAND" alt="BRAND" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=BRAND'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=NexSports" alt="NexSports" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=NexSports'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=CSG" alt="CSG" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=CSG'">
-                    <img src="https://placehold.co/200x60/f9f9f9/333?text=Finance+Tribune" alt="Bangladesh Finance Tribune" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text=Finance+Tribune'">
+                    @foreach ($logos as $logo)
+                        <img src="{{ $logo['url'] }}" alt="{{ $logo['name'] }}" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/200x60?text={{ urlencode($logo['name']) }}'">
+                    @endforeach
 
                 </div>
             </main>
